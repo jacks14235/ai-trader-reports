@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-09-daily",
+    "date": "2026-12-09",
+    "kind": "daily",
+    "title": "Daily paper briefing — 2026-12-09",
+    "source_sha256": "fb41e83cd054c625456f17ebb6453af319e86c49c599ed6f43cda7772cda05dc",
+    "published_at": "2026-12-09T20:34:25.372097+00:00"
+  },
+  {
     "id": "2026-12-08-daily",
     "date": "2026-12-08",
     "kind": "daily",
