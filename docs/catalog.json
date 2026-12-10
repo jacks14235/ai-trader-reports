@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-10-evening",
+    "date": "2026-12-10",
+    "kind": "evening",
+    "title": "One broker fill, two book evaluations, and no simulated fills",
+    "source_sha256": "83565633c65488c156383225c4f58cbeb301c064d5a440c702f02d48e220bfc5",
+    "published_at": "2026-12-10T22:04:00.909664+00:00"
+  },
+  {
     "id": "2026-12-10-daily",
     "date": "2026-12-10",
     "kind": "daily",
